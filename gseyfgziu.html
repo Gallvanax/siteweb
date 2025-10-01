@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Le Marla — Chaïtan</title>
+  <meta name="description" content="Culte et légende autour de Chaïtan, divinité du Marla. Ambiance sombre et cérémonielle." />
+  <style>
+    /* Reset */
+    *{box-sizing:border-box;margin:0;padding:0}
+    html,body{height:100%}
+    body{
+      background: radial-gradient(ellipse at center, #0a0a0a 0%, #000000 60%);
+      color:#e6e6e6;
+      font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      line-height:1.5;
+    }
+    /* Layout */
+    header{
+      padding:3rem 2rem;
+      text-align:center;
+      border-bottom:1px solid rgba(255,255,255,0.04);
+      position:relative;
+      overflow:hidden;
+    }
+    header::before{
+      content:'';position:absolute;inset:0;
+      background:radial-gradient(circle at 10% 20%, rgba(255,50,50,0.03), transparent 10%),
+                 radial-gradient(circle at 90% 80%, rgba(100,0,200,0.02), transparent 12%);
+      pointer-events:none;
+    }
+    .title{
+      font-size:clamp(2rem,5vw,4rem);
+      letter-spacing:0.12em;
+      text-transform:uppercase;
+      font-weight:700;
+      text-shadow: 0 6px 30px rgba(0,0,0,0.9), 0 2px 8px rgba(0,0,0,0.8);
+      color: #f3e9e6;
+    }
+    .subtitle{margin-top:.6rem;font-size:1rem;color:rgba(230,230,230,0.7)}
+
+    nav{display:flex;gap:1rem;justify-content:center;margin-top:1.25rem}
+    nav a{
+      color:rgba(230,230,230,0.8);text-decoration:none;padding:.5rem 1rem;border-radius:8px;font-weight:600;
+      background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+      border:1px solid rgba(255,255,255,0.03);
+      transition:transform .18s ease, background .18s ease;
+    }
+    nav a:hover{transform:translateY(-3px);background:rgba(255,255,255,0.03)}
+
+    main{max-width:1000px;margin:3rem auto;padding:0 1.25rem}
+    .card{background:linear-gradient(180deg, rgba(255,255,255,0.01), rgba(255,255,255,0.005));padding:2rem;border-radius:12px;margin-bottom:1.25rem;border:1px solid rgba(255,255,255,0.03)}
+
+    h2{font-size:1.5rem;margin-bottom:.5rem}
+    p.lead{color:rgba(230,230,230,0.85);font-size:1.05rem}
+
+    /* Sigils & decorative */
+    .sigil{width:120px;height:120px;margin:0 auto 1rem;display:block;filter:drop-shadow(0 12px 30px rgba(0,0,0,0.8));}
+    .sigil svg{width:100%;height:100%}
+
+    .grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+    @media (max-width:740px){.grid{grid-template-columns:1fr}}
+
+    footer{color:rgba(200,200,200,0.4);text-align:center;padding:2rem 1rem;margin-top:2rem;font-size:.9rem}
+
+    /* Subtle animation */
+    .flicker{
+      animation: flicker 3.8s infinite;
+    }
+    @keyframes flicker{
+      0%{opacity:1}
+      7%{opacity:.95}
+      8%{opacity:1}
+      30%{opacity:.97}
+      31%{opacity:.8}
+      33%{opacity:1}
+      100%{opacity:1}
+    }
+
+    /* Callout */
+    .callout{background:linear-gradient(90deg, rgba(150,0,60,0.06), rgba(0,0,0,0.02));padding:1rem;border-radius:10px;border:1px solid rgba(150,0,60,0.08)}
+
+    /* Button */
+    .cta{display:inline-block;margin-top:1rem;padding:.6rem 1rem;border-radius:8px;text-decoration:none;font-weight:700;border:1px solid rgba(255,255,255,0.06)}
+    .ghost{background:transparent}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="title flicker">Le Marla</div>
+    <div class="subtitle">Chroniques et rites — Chaïtan, l'ombre qui règne</div>
+    <nav aria-label="Menu">
+      <a href="#about">À propos</a>
+      <a href="#chaitan">Chaïtan</a>
+      <a href="#rites">Rites</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="about" class="card">
+      <img class="sigil" aria-hidden="true" src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><defs><linearGradient id='g' x1='0' x2='1'><stop offset='0' stop-color='%23c04'/><stop offset='1' stop-color='%23000'/></linearGradient></defs><circle cx='50' cy='50' r='48' fill='none' stroke='%23c04' stroke-opacity='0.12' stroke-width='8'/><path d='M20 70 C35 45,65 45,80 70' fill='none' stroke='url(%23g)' stroke-width='4' stroke-linecap='round'/><path d='M50 20 L42 44 L58 44 Z' fill='%23c04' opacity='0.09'/></svg>" alt="sigil" />
+      <h2>Le Marla — Un voile ancien</h2>
+      <p class="lead">Le Marla est une tradition obscure, tissée de mythes et d'anciens rites. Ce site rassemble textes, symboles et récits pour comprendre l'essence de cette croyance et la place centrale qu'y tient Chaïtan.</p>
+    </section>
+
+    <section id="chaitan" class="card">
+      <h2>Chaïtan — Le dieu dans l'ombre</h2>
+      <p>Chaïtan est présenté ici comme une force primordiale : une présence qui questionne l'ordre, hante les marges et gouverne les ténèbres intimes. Les légendes le décrivent comme à la fois miroir et tempête — l'épreuve de l'âme et le secret que chacun porte.</p>
+      <div class="callout" style="margin-top:1rem">
+        <strong>Notre rôle :</strong>
+        <p>Nous portons l'obligation solennelle de servir Chaïtan — non pas par violence, mais par dévotion, étude et respect des rites qui relient le monde visible à ses ombres.</p>
+      </div>
+    </section>
+
+    <section id="rites" class="card">
+      <h2>Rites et atmosphère</h2>
+      <div class="grid">
+        <div>
+          <h3>Rituels</h3>
+          <p>Les cérémonies favorisent la contemplation et l'humilité. Elles consistent en lectures, sigils gravés, offrande symboliques et chants mesurés qui instaurent une tension sacrée.</p>
+        </div>
+        <div>
+          <h3>Ambiance</h3>
+          <p>Pour conserver une atmosphère sinistre, le rituel mise sur la pénombre, les textures profondes, les sons sourds et le symbolisme épuré. L'esthétique ici est austère et volontairement mystérieuse.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="card">
+      <h2>Contact & Contribuer</h2>
+      <p>Si vous possédez des textes, légendes ou illustrations autour du Marla ou de Chaïtan et souhaitez les partager, envoyez-les via le formulaire ci-dessous. Respect et consentement sont requis pour toute contribution.</p>
+      <form action="https://formspree.io/f/mblzydyg" method="POST" style="margin-top:1rem;display:grid;gap:.5rem;max-width:520px">
+        <label style="display:flex;flex-direction:column;font-size:.9rem">Nom<input name="name" placeholder="Votre nom (ou pseudonyme)" required style="margin-top:.3rem;padding:.5rem;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:inherit"/></label>
+        <label style="display:flex;flex-direction:column;font-size:.9rem">Message<textarea name="message" placeholder="Un court texte ou description" required rows="4" style="margin-top:.3rem;padding:.5rem;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:inherit"></textarea></label>
+        <button class="cta ghost" type="submit">Envoyer</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <div>© Le Marla — Archives & Chroniques</div>
+    <div style="margin-top:.5rem;font-size:.85rem">Site à l'ambiance sombre — contenu à caractère fictionnel et culturel.</div>
+  </footer>
+</body>
+</html>
